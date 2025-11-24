@@ -1,0 +1,203 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Source Serif 4", serif;
+}
+
+a{
+  text-decoration: none;
+  color: black;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8e9dd;
+}
+
+.login-wrapper {
+  width: 100%;
+  max-width: 1100px;
+  background: #fdf6ef;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  display: flex;
+  overflow: hidden;
+}
+
+/* Panel izquierdo */
+.login-left {
+  width: 35%;
+  background: #f6d8ac;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* LOGO */
+.logo-jmj {
+  width: 70%;
+  max-width: 260px;
+  margin-bottom: 0px;
+}
+
+/* PERSONAJE */
+.mascot {
+  width: 80%;
+  max-width: 280px;
+}
+
+/* Panel derecho */
+.login-right {
+  width: 65%;
+  background: #ffffff;
+  padding: 40px 60px 50px;
+}
+
+.login-right h2 {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.login-right h3 {
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Botones sociales */
+.social-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.btn-social {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #ffffff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-social img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Indicador pasos */
+.steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.steps-line {
+  width: 60px;
+  height: 2px;
+  background: #d7d2cd;
+}
+
+.steps-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid #d7d2cd;
+  background: #ffffff;
+}
+
+/* Inputs */
+.form-group {
+  margin-bottom: 18px;
+  position: relative;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px 42px 12px 12px;
+  border-radius: 0;
+  border: 3px solid #b3b1ae;
+  font-size: 15px;
+}
+
+.form-control:focus {
+  border-color: #333;
+}
+
+.icon-right {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #777;
+}
+
+/* Recuperar contraseña */
+.forgot {
+  font-size: 14px;
+  text-align: center;
+  margin: 10px 0 25px;
+  color: #777;
+}
+
+.forgot a {
+  color: #2c76d6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Botón principal */
+.btn-login {
+  display: block;
+  margin: 0 auto;
+  padding: 12px 40px;
+  font-size: 18px;
+  border-radius: 4px;
+  border: 1px solid #c09c72;
+  background: #f9d9aa;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #c09c72;
+}
+
+.btn-login:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #c09c72;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .login-wrapper {
+    flex-direction: column;
+    max-width: 480px;
+  }
+  .login-left,
+  .login-right {
+    width: 100%;
+  }
+  .login-right {
+    padding: 30px 25px 40px;
+  }
+}

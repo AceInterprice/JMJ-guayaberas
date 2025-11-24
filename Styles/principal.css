@@ -1,0 +1,543 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Source Serif 4", serif;
+}
+body{
+    background: #FFF7EA;
+}
+footer{
+    background: #252B42;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    border-bottom: 1px solid #e0e0e0;
+    background: white;
+    font-size: 18px;
+}
+
+.LogoTip img {
+    width: 200px;
+}
+
+.opciones nav {
+    display: flex;
+    gap: 25px;
+}
+
+.opciones nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+.Buscador {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.Buscador input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.Buscador button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.Buscador button img {
+    width: 22px;
+}
+
+.carito-perfil {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#user img {
+    width: 22px;
+    vertical-align: middle;
+}
+
+#user a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 2px;
+}
+
+#carrto img {
+    width: 25px;
+}
+/* seccion general */
+section {
+    max-width: 1080px;
+    margin: 60px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 50px;
+    border-radius: 25px;
+}
+
+/* Seccion de colección */
+
+#Colección{
+    background: #FCE6C4;
+}
+
+#Temporada {
+    max-width: 450px;
+}
+
+#Temporada h2 {
+    font-size: 40px;
+    margin-bottom: 15px;    
+}
+
+#Temporada p {
+    font-size: 17px;
+    color: #444;
+    margin-bottom: 25px;
+}
+
+#Temporada button {
+    background: white;
+    color: black;
+    padding: 12px 24px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 20px;
+    border-bottom: 1px solid #000;
+}
+
+#Modelo {
+    position: relative;
+    width: 320px;
+    height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#Modelo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Círculo blanco grande */
+.circulo-blanco {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: white;
+    border-radius: 50%;
+    top: -30px;
+    right: 10px;
+    z-index: 3;
+}
+
+.circulo-blanco2 {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: white;
+    border-radius: 50%;
+    top: 300px;
+    left: -10px;
+    z-index: 3;
+}
+
+
+/* Punto morado arriba */
+.punto_arriba {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #a48cff;
+    border-radius: 50%;
+    top: 40px;
+    left: -20px;
+    z-index: 3;
+}
+
+/* Punto morado abajo */
+.punto_abajo {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: #a48cff;
+    border-radius: 50%;
+    bottom: 30px;
+    right: -15px;
+    z-index: 3;
+}
+
+
+/* Fin de la seccion de Colección*/
+
+/* Seccion de novedades*/
+#Novedades {
+    display: grid;
+    grid-template-columns: 4fr; 
+    margin-right: 22.5%;
+}
+#Novedades .Contenedor {
+    display: flex;
+    gap: 20px; 
+    
+}
+
+/* --------------------------
+    COLUMNA IZQUIERDA
+---------------------------- */
+/* Columna izquierda — solo la tarjeta Top */
+.columna-izquierda {
+    display: block; /* ya no grid */
+}
+
+/* Columna derecha — tarjetas Infantil y Formal */
+.columna-derecha {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* espacio entre las dos tarjetas */
+}
+
+  
+
+/* TARJETA BASE para Infantil / Formal */
+.Infantil, .Formal {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #000; /* fondo por si la imagen tarda */
+}
+
+.Top img,
+.Infantil img,
+.Formal img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.55); /* oscurecer imagen para que el texto resalte */
+}
+
+/* --------------------------
+    TARJETA TOP (DOBLE ALTURA)
+---------------------------- */
+/* Tarjeta Top */
+.Top {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 20px;   
+    width: 450px;
+} 
+
+/* --------------------------
+    TARJETAS PEQUEÑAS (Infantil & Formal)
+---------------------------- */
+.Infantil, .Formal {
+    height: 240px;
+    width: 450px;
+}
+
+/* --------------------------
+   TEXTO SOBRE LA IMAGEN
+---------------------------- */
+.Top h3,
+.Infantil h4,
+.Formal h4 {
+    position: absolute;
+    bottom: 60px;
+    left: 20px;
+    color: white;
+    font-weight: 700;
+    max-width: 75%;
+    line-height: 1.2;
+}
+
+/* Ajustes de tipografía */
+.Top h3 {
+    font-size: 1.9rem;
+}
+.Infantil h4, .Formal h4 {
+    font-size: 1.3rem;
+}
+
+/* --------------------------
+   BOTONES SOBRE LA IMAGEN
+---------------------------- */
+.Top button,
+.Infantil button,
+.Formal button {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: white;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.Top button:hover,
+.Infantil button:hover,
+.Formal button:hover {
+    transform: scale(1.05);
+}
+
+/* --------------------------
+   COLUMNA DERECHA — PELUCHE
+---------------------------- */
+.Peluche {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 20px;
+}
+
+.Peluche img {
+    width: 310px;
+    height: 310px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #eee;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.Peluche h2 {
+    margin-top: 10px;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.Peluche button {
+    background: white;
+    color: black;
+    padding: 12px 24px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 20px;
+    border-bottom: 1px solid #000;
+}
+
+
+/* --- FOOTER --- */
+
+footer {
+    color: #ffffff;
+    padding: 50px 5%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-auto-rows: auto;
+    gap: 40px;
+}
+
+/* Bloque principal con botón a la derecha */
+footer .info {
+    grid-column: 1 / 6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer .info h3,
+footer .info p {
+    margin: 0;
+}
+
+footer h3{
+    font-size: 18px;
+}
+
+footer h5{
+    font-size: 16px;
+}
+footer a, p{
+    font-size: 14px;
+}
+
+footer .info button {
+    background: #23A6F0;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Secciones de enlaces */
+footer nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+footer a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+/* Contacto con iconos */
+#Contacto nav a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#Contacto img {
+    width: 18px;
+    height: 18px;
+}
+
+/* Parte final centrada */
+#final {
+   grid-column: 1 / 6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#final img {
+    width: 26px;
+    margin: 0 8px;
+}
+
+/* === SECCIÓN CATÁLOGO === */
+
+#CatalogoGuayaberas {
+    margin: 40px auto;
+    width: 90%;
+    max-width: 1300px;
+}
+
+.Cont-gen{
+  width: 1080px; 
+  margin: 0 auto;
+}
+/* --- TEXTO SUPERIOR --- */
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo-seccion h2 {
+    font-size: 42px;
+    margin: 5px 0;
+}
+
+.titulo-seccion h4 {
+    font-size: 20px;
+    margin: 0;
+}
+
+
+/* --- GRID DE 3 COLUMNAS FIJAS --- */
+.contenedor-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);   /* siempre 3 columnas */
+    gap: 30px;
+    justify-items: center;  /* centra las cards si no ocupan todo */
+}
+
+
+/* --- CARDS --- */
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+    max-width: 350px;  /* todas del mismo ancho */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+}
+
+.card .precio {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+/* --- COLORES --- */
+.colores {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.color {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+}
+
+.color.blanco { background: #fff; }
+.color.beige { background: #e6d8c3; }
+.color.negro { background: #000; }
+
+
+/* --- ACCIONES --- */
+.acciones {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.acciones input {
+    width: 55px;
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    text-align: center;
+}
+
+.acciones button {
+    padding: 8px 14px;
+    background: #111;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.acciones button:hover {
+    background: #333;
+}
+
+
